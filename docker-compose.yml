@@ -1,0 +1,6 @@
+services:
+  webserver:
+    build: .
+    container_name: ratchakit
+    ports:
+      - "8080:80"
